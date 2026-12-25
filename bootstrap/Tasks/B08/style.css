@@ -1,0 +1,21 @@
+.card {
+  max-width: 450px;
+  border: 2px solid #446331;
+  background: #faf8ed;
+}
+
+h1,
+h2 {
+  color: #385123;
+  font-family: Georgia, serif;
+}
+
+.btn {
+  background: #385123;
+  color: white;
+}
+
+.btn:hover {
+  background: #263918;
+  color: white;
+}

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Olivia dashboard | Olivia</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" />
+  </head>
+  <body>
+    <header class="navbar bg-success text-white">
+      <div class="container">
+        <strong>Olivia family press</strong>
+        <span>Admin · October 2026</span>
+      </div>
+    </header>
+    <main class="container py-4">
+      <h1 class="mb-4">Olivia dashboard</h1>
+      <div class="row">
+        <nav class="col-md-3 nav flex-md-column">
+          <a class="nav-link text-success" href="#summary">Summary</a>
+          <a class="nav-link text-success" href="#orders">Orders</a>
+        </nav>
+        <section class="col-md-9">
+          <div class="row g-3" id="summary">
+            <div class="col-sm-6"><h2 class="card h5 p-3 bg-warning-subtle">Pending: 3</h2></div>
+            <div class="col-sm-6"><h2 class="card h5 p-3 bg-success-subtle">Confirmed: 5</h2></div>
+          </div>
+          <h2 class="h4 my-3">Recent orders</h2>
+          <div class="table-responsive" id="orders">
+            <table class="table table-striped text-nowrap">
+              <caption>October 2026</caption>
+              <thead>
+                <tr>
+                  <th>Order</th>
+                  <th>Farmer</th>
+                  <th>Date</th>
+                  <th>Weight</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>ORD-1001</td>
+                  <td>Ahmad Farmer</td>
+                  <td>20 Oct</td>
+                  <td>250 kg</td>
+                  <td>Confirmed</td>
+                </tr>
+                <tr>
+                  <td>ORD-1002</td>
+                  <td>Sara Ali</td>
+                  <td>22 Oct</td>
+                  <td>180 kg</td>
+                  <td>Pending</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

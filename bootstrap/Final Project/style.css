@@ -1,0 +1,39 @@
+body {
+  background-color: #faf9f2;
+  color: #263721;
+}
+
+h1, h2, .navbar-brand {
+  font-family: Georgia, serif;
+  color: #30502b;
+}
+
+.navbar, .hero {
+  background-color: #e5eed9;
+}
+
+.btn-success {
+  background-color: #395d32;
+  border-color: #395d32;
+}
+
+.card {
+  border-color: #cddac2;
+}
+
+footer {
+  background-color: #274529;
+  color: white;
+}
+
+#checked {
+  display: none;
+}
+
+#checked:target {
+  display: block;
+}
+
+.confirmed-progress {
+  width: 62.5%;
+}

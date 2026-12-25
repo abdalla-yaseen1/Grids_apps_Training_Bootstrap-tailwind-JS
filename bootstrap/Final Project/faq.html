@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Common questions | Olivia</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Olivia</a>
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+          aria-controls="menu"
+          aria-label="Menu"
+          aria-expanded="false"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <div class="navbar-nav ms-auto">
+            <a class="nav-link" href="index.html">Home</a>
+            <a class="nav-link" href="about.html">About</a>
+            <a class="nav-link" href="services.html">Services</a>
+            <a class="nav-link" href="products.html">Products</a>
+            <a class="nav-link" href="pricing.html">Pricing</a>
+            <a class="nav-link" href="blog.html">Blog</a>
+            <a class="nav-link active fw-bold" aria-current="page" href="faq.html">FAQ</a>
+            <a class="nav-link" href="contact.html">Contact</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main class="container py-4">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Common questions</li>
+        </ol>
+      </nav>
+      <h1 class="mb-4">Common questions</h1>
+      <div class="accordion" id="questions">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              data-bs-toggle="collapse"
+              data-bs-target="#answer0"
+              aria-expanded="false"
+              aria-controls="answer0"
+            >
+              When can farmers bring olives?
+            </button>
+          </h2>
+          <div class="accordion-collapse collapse" id="answer0" data-bs-parent="#questions">
+            <p class="accordion-body">
+              Olivia opens Sunday through Thursday from 8 AM to 6 PM. Appointment start times are 08:00, 10:00,
+              12:00 and 14:00.
+            </p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              data-bs-toggle="collapse"
+              data-bs-target="#answer1"
+              aria-expanded="false"
+              aria-controls="answer1"
+            >
+              What do I need to book?
+            </button>
+          </h2>
+          <div class="accordion-collapse collapse" id="answer1" data-bs-parent="#questions">
+            <p class="accordion-body">
+              Have your name, phone number and approximate harvest weight in kilograms ready. Choose a date and
+              time, then wait for confirmation from the mill.
+            </p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              data-bs-toggle="collapse"
+              data-bs-target="#answer2"
+              aria-expanded="false"
+              aria-controls="answer2"
+            >
+              Can I change the weight?
+            </button>
+          </h2>
+          <div class="accordion-collapse collapse" id="answer2" data-bs-parent="#questions">
+            <p class="accordion-body">
+              Yes. Contact the mill with your order number before arrival so the operator can adjust your time
+              block.
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="text-center p-3">Olivia · Sunday to Thursday, 8 AM – 6 PM</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

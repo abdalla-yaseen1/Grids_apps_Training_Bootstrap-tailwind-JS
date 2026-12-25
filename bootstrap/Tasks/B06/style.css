@@ -1,0 +1,7 @@
+#checked {
+  display: none;
+}
+
+#checked:target {
+  display: block;
+}

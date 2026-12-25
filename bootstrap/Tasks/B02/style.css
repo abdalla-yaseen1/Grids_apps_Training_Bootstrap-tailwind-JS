@@ -1,0 +1,11 @@
+form {
+  max-width: 400px;
+}
+
+#checked {
+  display: none;
+}
+
+#checked:target {
+  display: block;
+}
