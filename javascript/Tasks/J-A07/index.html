@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Debugging practice</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Debugging practice</h1>
+      <p>Practice example · loading a farmer list</p>
+      <button id="load">Load farmers</button>
+      <p id="message" role="status"></p>
+      <ul id="list"></ul>
+      <details>
+        <summary>What was fixed?</summary>
+        <p>The old code used a promise as an array and selected a missing element.</p>
+        <p>Wait for the JSON, use the existing list and clear old rows before rendering again.</p>
+      </details>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

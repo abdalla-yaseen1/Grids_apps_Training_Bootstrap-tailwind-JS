@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main>
+    <h1>Student manager</h1>
+    <form id="form">
+      <label>
+        Student
+        <input id="text" type="text" required pattern=".*[^ ].*" />
+      </label>
+      <label>
+        Score
+        <input id="score" type="number" required min="0" max="100" />
+      </label>
+      <button id="save">Add</button>
+      <button type="button" id="cancel" hidden>Cancel</button>
+    </form>
+    <label>
+      Grade
+      <select id="grade">
+        <option>All</option>
+        <option>A</option>
+        <option>B</option>
+        <option>C</option>
+        <option>D</option>
+        <option>F</option>
+      </select>
+    </label>
+    <label>
+      Status
+      <select id="filter">
+        <option>All</option>
+        <option>Pass</option>
+        <option>Fail</option>
+      </select>
+    </label>
+    <ul id="list"></ul>
+  </main>
+  <script src="script.js"></script>
+</body>
+
+</html>

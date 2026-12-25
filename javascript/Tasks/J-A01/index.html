@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Country explorer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Country explorer</h1>
+      <label>
+        Search
+        <input type="search" id="search" />
+      </label>
+      <label>
+        Region
+        <select id="filter">
+          <option>All</option>
+          <option>Asia</option>
+          <option>Europe</option>
+          <option>Africa</option>
+        </select>
+      </label>
+      <p id="message" role="status"></p>
+      <ul id="list"></ul>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

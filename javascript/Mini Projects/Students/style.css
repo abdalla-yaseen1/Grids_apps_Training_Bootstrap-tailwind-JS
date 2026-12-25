@@ -1,0 +1,67 @@
+body {
+margin: 0;
+background: #f4f6ef;
+color: #273b26;
+font: 16px/1.5 Arial, sans-serif;
+    }
+
+
+    main {
+overflow-wrap: anywhere;
+max-width: 760px;
+margin: 5vh auto;
+padding: 22px;
+background: white;
+border-top: 5px solid #365b32;
+    }
+
+
+    h1 {
+font-size: 26px;
+margin-top: 0;
+    }
+
+
+    label {
+display: inline-block;
+margin: 6px 6px 6px 0;
+    }
+
+
+    input,
+    select,
+    textarea,
+    button {
+max-width: 100%;
+box-sizing: border-box;
+padding: 7px;
+font: inherit;
+border: 1px solid #99aa98;
+border-radius: 5px;
+    }
+
+
+    button {
+background: #365b32;
+color: white;
+cursor: pointer;
+margin: 3px;
+    }
+
+
+    button:disabled {
+opacity: 0.55;
+cursor: default;
+    }
+
+
+    ul {
+list-style: none;
+padding: 0;
+    }
+
+
+    li {
+border-top: 1px solid #dde5d9;
+padding: 10px 0;
+    }

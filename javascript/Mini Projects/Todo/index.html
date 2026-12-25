@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Todo list</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Todo list</h1>
+      <form id="form">
+        <label>
+          Task
+          <input id="text" type="text" required />
+        </label>
+        <button id="save">Add</button>
+        <button type="button" id="cancel" hidden>Cancel</button>
+      </form>
+      <p id="message" role="status"></p>
+      <label>
+        Status
+        <select id="filter">
+          <option>All</option>
+          <option>Open</option>
+          <option>Done</option>
+        </select>
+      </label>
+      <ul id="list"></ul>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

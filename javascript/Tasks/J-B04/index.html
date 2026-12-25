@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Salary summary</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Salary summary</h1>
+      <p>Add the bonus and subtract deductions.</p>
+      <form id="form">
+        <label>
+          Base salary
+          <input id="salary" type="number" required step="any" min="0" />
+        </label>
+        <label>
+          Bonus
+          <input id="bonus" type="number" required step="any" min="0" />
+        </label>
+        <label>
+          Deductions
+          <input id="deductions" type="number" required step="any" min="0" />
+        </label>
+        <button>Run</button>
+      </form>
+      <p id="result" role="status"></p>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Olivia inventory</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Olivia inventory</h1>
+      <header>Family olive press · Inventory management</header>
+      <form id="form">
+        <label>
+          Product
+          <input id="product" type="text" required maxlength="60" />
+        </label>
+        <label>
+          Category
+          <select id="category">
+            <option>Oil</option>
+            <option>Packaging</option>
+            <option>Supplies</option>
+          </select>
+        </label>
+        <label>
+          Quantity
+          <input id="stock" type="number" required min="0" max="1000000" />
+        </label>
+        <button id="save">Add product</button>
+        <button type="button" id="cancel" hidden>Cancel</button>
+      </form>
+      <p id="message" role="status">Loading inventory...</p>
+      <label>
+        Search
+        <input type="search" id="search" />
+      </label>
+      <label>
+        Category
+        <select id="filter">
+          <option>All</option>
+          <option>Oil</option>
+          <option>Packaging</option>
+          <option>Supplies</option>
+        </select>
+      </label>
+      <ul id="list"></ul>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

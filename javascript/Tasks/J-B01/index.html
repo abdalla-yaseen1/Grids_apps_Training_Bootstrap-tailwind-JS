@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Calculator</h1>
+      <p>Choose one operation.</p>
+      <form id="form">
+        <label>
+          First number
+          <input id="a" type="number" required step="any" />
+        </label>
+        <label>
+          Operation
+          <select id="op">
+            <option>+</option>
+            <option>-</option>
+            <option>*</option>
+            <option>/</option>
+          </select>
+        </label>
+        <label>
+          Second number
+          <input id="b" type="number" required step="any" />
+        </label>
+        <button>Run</button>
+      </form>
+      <p id="result" role="status"></p>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

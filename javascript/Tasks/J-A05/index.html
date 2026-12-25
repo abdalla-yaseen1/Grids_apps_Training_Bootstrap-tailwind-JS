@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Farmer API</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Farmer API</h1>
+      <form id="form">
+        <label>
+          Farmer name
+          <input id="farmer" type="text" required maxlength="60" />
+        </label>
+        <button id="save">Add</button>
+        <button id="cancel" type="button" hidden>Cancel</button>
+      </form>
+      <p id="message" role="status"></p>
+      <ul id="list"></ul>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
