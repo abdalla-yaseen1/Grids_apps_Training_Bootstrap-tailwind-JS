@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Analytics | Olivia</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="md:flex min-h-screen">
+      <nav class="bg-green-900 text-white p-5 md:w-48 shrink-0">
+        <a class="text-2xl font-bold" href="index.html">Olivia</a>
+        <div class="flex flex-wrap gap-3 mt-5 md:flex-col">
+          <a class="hover:underline focus-visible:underline" href="dashboard.html">Overview</a>
+          <a class="hover:underline focus-visible:underline" href="customers.html">Customers</a>
+          <a class="hover:underline focus-visible:underline" href="orders.html">Orders</a>
+          <a class="font-bold underline" aria-current="page" href="analytics.html">Analytics</a>
+          <a class="hover:underline focus-visible:underline" href="reports.html">Reports</a>
+          <a class="hover:underline focus-visible:underline" href="settings.html">Settings</a>
+          <a class="hover:underline focus-visible:underline" href="profile.html">Profile</a>
+        </div>
+      </nav>
+      <main class="p-5 md:p-8 w-full min-w-0">
+        <h1 class="text-2xl font-bold text-green-900 mb-4">Analytics</h1>
+        <div class="grid gap-3 sm:grid-cols-3">
+          <p class="bg-green-100 rounded p-4">Orders: 8</p>
+          <p class="bg-yellow-100 rounded p-4">Pending: 3</p>
+          <p class="bg-green-100 rounded p-4">Confirmed: 5</p>
+        </div>
+        <h2 class="font-bold text-xl mt-6">Expected intake</h2>
+        <p>2,100 kg in October 2026</p>
+        <p>Peak day: 22 October, 580 kg</p>
+        <label class="block mt-4">
+          Confirmed bookings: 5 of 8
+          <br />
+          <progress value="5" max="8"></progress>
+        </label>
+      </main>
+    </div>
+  </body>
+</html>

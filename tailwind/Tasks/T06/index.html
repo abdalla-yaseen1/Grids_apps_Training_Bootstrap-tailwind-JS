@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Account forms | Olivia</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <main class="max-w-4xl mx-auto p-5">
+      <h1 class="text-2xl font-bold text-green-900 mb-4">Olivia accounts</h1>
+      <p class="mb-4">Practice only. Use sample details.</p>
+      <div class="grid md:grid-cols-2 gap-5">
+        <form class="bg-white p-5 border border-gray-200 rounded space-y-4" action="#checked">
+          <h2 class="text-xl font-bold">Login</h2>
+          <label class="block">
+            Email
+            <input
+              type="email"
+              required
+              class="w-full border rounded p-2 mt-1 peer focus:ring-2 user-invalid:border-red-600"
+            />
+            <span class="hidden peer-user-invalid:block text-red-700 text-sm">Enter a valid email address.</span>
+          </label>
+          <label class="block">
+            Password
+            <input
+              type="password"
+              required
+              minlength="8"
+              placeholder="8 characters minimum"
+              class="w-full border rounded p-2 mt-1 peer focus:ring-2 user-invalid:border-red-600"
+            />
+            <span class="hidden peer-user-invalid:block text-red-700 text-sm">Use at least 8 characters.</span>
+          </label>
+          <button
+            class="inline-block bg-green-800 text-white rounded px-4 py-2 transition-colors hover:bg-green-900 focus-visible:ring-2"
+          >
+            Login
+          </button>
+        </form>
+        <form class="bg-white p-5 border border-gray-200 rounded space-y-4" action="#checked">
+          <h2 class="text-xl font-bold">Register</h2>
+          <label class="block">
+            Full name
+            <input
+              type="text"
+              required
+              class="w-full border rounded p-2 mt-1 peer focus:ring-2 user-invalid:border-red-600"
+            />
+            <span class="hidden peer-user-invalid:block text-red-700 text-sm">Enter your full name.</span>
+          </label>
+          <label class="block">
+            Email
+            <input
+              type="email"
+              required
+              class="w-full border rounded p-2 mt-1 peer focus:ring-2 user-invalid:border-red-600"
+            />
+            <span class="hidden peer-user-invalid:block text-red-700 text-sm">Enter a valid email address.</span>
+          </label>
+          <label class="block">
+            Password
+            <input
+              type="password"
+              required
+              minlength="8"
+              placeholder="8 characters minimum"
+              class="w-full border rounded p-2 mt-1 peer focus:ring-2 user-invalid:border-red-600"
+            />
+            <span class="hidden peer-user-invalid:block text-red-700 text-sm">Use at least 8 characters.</span>
+          </label>
+          <button
+            class="inline-block bg-green-800 text-white rounded px-4 py-2 transition-colors hover:bg-green-900 focus-visible:ring-2"
+          >
+            Register
+          </button>
+        </form>
+      </div>
+      <p id="checked" class="hidden target:block text-green-800">Details checked. No account data was saved.</p>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Admin dashboard | Olivia</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <main class="max-w-4xl mx-auto p-5">
+      <h1 class="text-2xl font-bold text-green-900 mb-4">Olivia – Admin</h1>
+      <div class="grid sm:grid-cols-2 gap-4 mb-5">
+        <p class="p-4 bg-yellow-100">Pending orders: 3</p>
+        <p class="p-4 bg-green-100">Confirmed orders: 5</p>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left whitespace-nowrap">
+          <thead class="bg-green-100">
+            <tr>
+              <th class="p-3">Order</th>
+              <th class="p-3">Customer</th>
+              <th class="p-3">Date</th>
+              <th class="p-3">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b border-gray-200">
+              <td class="p-3">ORD-1001</td>
+              <td class="p-3">Ahmad</td>
+              <td class="p-3">2026-10-20</td>
+              <td class="p-3">Confirmed</td>
+            </tr>
+            <tr class="border-b border-gray-200">
+              <td class="p-3">ORD-1002</td>
+              <td class="p-3">Sara</td>
+              <td class="p-3">2026-10-22</td>
+              <td class="p-3">Pending</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </body>
+</html>

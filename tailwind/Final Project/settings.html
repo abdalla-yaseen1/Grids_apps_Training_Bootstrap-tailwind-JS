@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Settings | Olivia</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="md:flex min-h-screen">
+      <nav class="bg-green-900 text-white p-5 md:w-48 shrink-0">
+        <a class="text-2xl font-bold" href="index.html">Olivia</a>
+        <div class="flex flex-wrap gap-3 mt-5 md:flex-col">
+          <a class="hover:underline focus-visible:underline" href="dashboard.html">Overview</a>
+          <a class="hover:underline focus-visible:underline" href="customers.html">Customers</a>
+          <a class="hover:underline focus-visible:underline" href="orders.html">Orders</a>
+          <a class="hover:underline focus-visible:underline" href="analytics.html">Analytics</a>
+          <a class="hover:underline focus-visible:underline" href="reports.html">Reports</a>
+          <a class="font-bold underline" aria-current="page" href="settings.html">Settings</a>
+          <a class="hover:underline focus-visible:underline" href="profile.html">Profile</a>
+        </div>
+      </nav>
+      <main class="p-5 md:p-8 w-full min-w-0">
+        <h1 class="text-2xl font-bold text-green-900 mb-4">Settings</h1>
+        <form class="max-w-sm space-y-4">
+          <label class="block">
+            Mill name
+            <input class="block border p-2 rounded w-full" value="Olivia family press" />
+          </label>
+          <label class="block">
+            <input type="checkbox" class="accent-green-800" checked />
+            Booking notifications
+          </label>
+          <label class="block">
+            <input type="checkbox" disabled class="disabled:opacity-50" />
+            SMS reminders (unavailable in demo)
+          </label>
+          <p>Preview only. Changes are temporary.</p>
+          <button
+            class="inline-block bg-green-800 text-white rounded px-4 py-2 transition-colors hover:bg-green-900 focus-visible:ring-2"
+            type="reset"
+          >
+            Reset
+          </button>
+        </form>
+      </main>
+    </div>
+  </body>
+</html>

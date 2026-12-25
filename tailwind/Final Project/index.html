@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Home | Olivia</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <nav class="bg-green-900 text-white p-4 flex flex-wrap gap-4">
+      <strong>Olivia</strong>
+      <a href="#pricing" class="hover:underline">Pricing</a>
+      <a href="dashboard.html" class="hover:underline">Dashboard</a>
+    </nav>
+    <main class="max-w-5xl mx-auto p-4 space-y-8">
+      <section class="bg-green-100 p-6 md:p-10 grid md:grid-cols-2 gap-6 items-center">
+        <div>
+          <h1 class="text-3xl font-bold text-green-900 mb-3">Olivia mill management</h1>
+          <p class="mb-4">Organize bookings and olive deliveries in one place.</p>
+          <a
+            class="inline-block bg-green-800 text-white rounded px-4 py-2 transition-colors hover:bg-green-900 focus-visible:ring-2"
+            href="dashboard.html"
+          >
+            Open dashboard
+          </a>
+          <a class="underline ml-2" href="#pricing">Plans</a>
+        </div>
+        <div id="hours" class="bg-white p-5 border border-gray-200 rounded">
+          <h2 class="font-bold">Olivia family press</h2>
+          <p>Sunday to Thursday · 8 AM to 6 PM</p>
+          <p class="mt-3 text-green-800">“Our farmers know exactly when to arrive.” — Sara</p>
+        </div>
+      </section>
+      <section>
+        <h2 class="text-2xl font-bold text-green-900 mb-4">Features</h2>
+        <div class="grid gap-3 md:grid-cols-3">
+          <p class="bg-white p-5 border border-gray-200 rounded">Farmer directory</p>
+          <p class="bg-white p-5 border border-gray-200 rounded">Pressing schedule</p>
+          <p class="bg-white p-5 border border-gray-200 rounded">Intake reports</p>
+        </div>
+      </section>
+      <section>
+        <h2 class="text-2xl font-bold text-green-900 mb-4">How it works</h2>
+        <ol class="list-decimal pl-6">
+          <li>Record the farmer’s name and delivery weight.</li>
+          <li>Confirm an available time.</li>
+          <li>Check the daily report.</li>
+        </ol>
+      </section>
+      <section id="pricing">
+        <h2 class="text-2xl font-bold text-green-900 mb-4">Monthly plans</h2>
+        <div class="grid gap-4 md:grid-cols-3">
+          <article class="bg-white p-5 border border-gray-200 rounded">
+            <h3 class="font-bold text-xl">Family</h3>
+            <p class="text-2xl my-3">$19</p>
+            <p>One press</p>
+            <p>100 bookings per month</p>
+          </article>
+          <article class="bg-green-100 border-2 border-green-700 rounded p-5">
+            <h3 class="font-bold text-xl">Mill</h3>
+            <p class="text-green-800">Recommended</p>
+            <p class="text-2xl my-3">$39</p>
+            <p>Three presses</p>
+            <p>Unlimited bookings</p>
+          </article>
+          <article class="bg-white p-5 border border-gray-200 rounded">
+            <h3 class="font-bold text-xl">Cooperative</h3>
+            <p class="text-2xl my-3">$79</p>
+            <p>Multiple locations</p>
+            <p>Unlimited team members</p>
+          </article>
+        </div>
+      </section>
+      <section>
+        <h2 class="text-2xl font-bold text-green-900 mb-4">Customer reviews</h2>
+        <blockquote>“I can plan my trip before loading the truck.” — Ahmad</blockquote>
+        <blockquote>“We know the weight of each delivery in advance.” — Omar</blockquote>
+      </section>
+      <section>
+        <h2 class="text-2xl font-bold text-green-900 mb-4">Common questions</h2>
+        <details class="border-b border-gray-300 py-3">
+          <summary class="cursor-pointer font-bold">When can farmers bring olives?</summary>
+          <p>
+            Olivia opens Sunday through Thursday from 8 AM to 6 PM. Appointment start times are 08:00, 10:00, 12:00
+            and 14:00.
+          </p>
+        </details>
+        <details class="border-b border-gray-300 py-3">
+          <summary class="cursor-pointer font-bold">What do I need to book?</summary>
+          <p>
+            Have your name, phone number and approximate harvest weight in kilograms ready. Choose a date and time,
+            then wait for confirmation from the mill.
+          </p>
+        </details>
+      </section>
+      <a
+        href="mailto:info@olivia-press.com"
+        class="inline-block bg-green-800 text-white rounded px-4 py-2 transition-colors hover:bg-green-900 focus-visible:ring-2"
+      >
+        Ask about a plan
+      </a>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Reports | Olivia</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="md:flex min-h-screen">
+      <nav class="bg-green-900 text-white p-5 md:w-48 shrink-0">
+        <a class="text-2xl font-bold" href="index.html">Olivia</a>
+        <div class="flex flex-wrap gap-3 mt-5 md:flex-col">
+          <a class="hover:underline focus-visible:underline" href="dashboard.html">Overview</a>
+          <a class="hover:underline focus-visible:underline" href="customers.html">Customers</a>
+          <a class="hover:underline focus-visible:underline" href="orders.html">Orders</a>
+          <a class="hover:underline focus-visible:underline" href="analytics.html">Analytics</a>
+          <a class="font-bold underline" aria-current="page" href="reports.html">Reports</a>
+          <a class="hover:underline focus-visible:underline" href="settings.html">Settings</a>
+          <a class="hover:underline focus-visible:underline" href="profile.html">Profile</a>
+        </div>
+      </nav>
+      <main class="p-5 md:p-8 w-full min-w-0">
+        <h1 class="text-2xl font-bold text-green-900 mb-4">Reports</h1>
+        <h2 class="text-xl mb-3">October 2026</h2>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left whitespace-nowrap">
+            <thead class="bg-green-100">
+              <tr>
+                <th class="p-3">Status</th>
+                <th class="p-3">Bookings</th>
+                <th class="p-3">Weight</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="border-b border-gray-200">
+                <td class="p-3">Pending</td>
+                <td class="p-3">3</td>
+                <td class="p-3">780 kg</td>
+              </tr>
+              <tr class="border-b border-gray-200">
+                <td class="p-3">Confirmed</td>
+                <td class="p-3">5</td>
+                <td class="p-3">1,320 kg</td>
+              </tr>
+              <tr class="border-b border-gray-200">
+                <td class="p-3">Total</td>
+                <td class="p-3">8</td>
+                <td class="p-3">2,100 kg</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dashboard | Olivia</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <main class="max-w-4xl mx-auto p-5">
+      <h1 class="text-2xl font-bold text-green-900 mb-4">Olivia dashboard</h1>
+      <div class="grid gap-3 sm:grid-cols-3">
+        <p class="bg-green-100 rounded p-4">Orders: 8</p>
+        <p class="bg-yellow-100 rounded p-4">Pending: 3</p>
+        <p class="bg-green-100 rounded p-4">Confirmed: 5</p>
+      </div>
+      <h2 class="text-xl font-bold mt-6 mb-3">Recent orders</h2>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left whitespace-nowrap">
+          <thead class="bg-green-100">
+            <tr>
+              <th class="p-3">Order</th>
+              <th class="p-3">Farmer</th>
+              <th class="p-3">Date</th>
+              <th class="p-3">Weight</th>
+              <th class="p-3">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b border-gray-200">
+              <td class="p-3">ORD-1001</td>
+              <td class="p-3">Ahmad Farmer</td>
+              <td class="p-3">20 Oct</td>
+              <td class="p-3">250 kg</td>
+              <td class="p-3">Confirmed</td>
+            </tr>
+            <tr class="border-b border-gray-200">
+              <td class="p-3">ORD-1002</td>
+              <td class="p-3">Sara Ali</td>
+              <td class="p-3">22 Oct</td>
+              <td class="p-3">180 kg</td>
+              <td class="p-3">Pending</td>
+            </tr>
+            <tr class="border-b border-gray-200">
+              <td class="p-3">ORD-1003</td>
+              <td class="p-3">Omar Khalil</td>
+              <td class="p-3">22 Oct</td>
+              <td class="p-3">400 kg</td>
+              <td class="p-3">Confirmed</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <h2 class="text-xl font-bold mt-6">Activity</h2>
+      <ul class="list-disc pl-5">
+        <li>Ahmad confirmed his slot.</li>
+        <li>Sara requested a time for 180 kg.</li>
+      </ul>
+    </main>
+  </body>
+</html>
